@@ -4,8 +4,8 @@
   "description": "루미(LUMIE) 의류 단가 & 견적 계산 및 매장 발주 대시보드",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#FAF8F5",
-  "theme_color": "#8B5E3C",
+  "background_color": "#f5f7fa",
+  "theme_color": "#1e293b",
   "icons": [
     {
       "src": "/icon-192.png",
